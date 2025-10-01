@@ -1,0 +1,5 @@
+is_global = true
+build_property.RootNamespace = OnnxObjectDetection
+build_property.ProjectDir = /Users/georgek/Downloads/dotnet machinelearning-samples main samples-csharp_end-to-end-apps_ObjectDetection-Onnx/OnnxObjectDetection/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 

@@ -1,0 +1,5 @@
+/Users/georgek/Downloads/dotnet machinelearning-samples main samples-csharp_end-to-end-apps_ObjectDetection-Onnx/OnnxObjectDetection/obj/Debug/netstandard2.1/OnnxObjectDetection.csproj.AssemblyReference.cache
+/Users/georgek/Downloads/dotnet machinelearning-samples main samples-csharp_end-to-end-apps_ObjectDetection-Onnx/OnnxObjectDetection/obj/Debug/netstandard2.1/OnnxObjectDetection.GeneratedMSBuildEditorConfig.editorconfig
+/Users/georgek/Downloads/dotnet machinelearning-samples main samples-csharp_end-to-end-apps_ObjectDetection-Onnx/OnnxObjectDetection/obj/Debug/netstandard2.1/OnnxObjectDetection.AssemblyInfoInputs.cache
+/Users/georgek/Downloads/dotnet machinelearning-samples main samples-csharp_end-to-end-apps_ObjectDetection-Onnx/OnnxObjectDetection/obj/Debug/netstandard2.1/OnnxObjectDetection.AssemblyInfo.cs
+/Users/georgek/Downloads/dotnet machinelearning-samples main samples-csharp_end-to-end-apps_ObjectDetection-Onnx/OnnxObjectDetection/obj/Debug/netstandard2.1/OnnxObjectDetection.csproj.CoreCompileInputs.cache

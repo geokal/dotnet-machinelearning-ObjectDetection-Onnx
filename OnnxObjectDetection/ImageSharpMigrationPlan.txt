@@ -1,0 +1,9 @@
+// This file will be used to track the migration of System.Drawing to ImageSharp for cross-platform support.
+// Steps:
+// 1. Add ImageSharp NuGet package to OnnxObjectDetection.csproj
+// 2. Replace System.Drawing.Bitmap with SixLabors.ImageSharp.Image
+// 3. Replace System.Drawing.Color with SixLabors.ImageSharp.Color
+// 4. Replace System.Drawing.RectangleF with SixLabors.ImageSharp.RectangleF
+// 5. Update all usages and using statements
+// 6. Remove System.Drawing references
+// 7. Test build and functionality on macOS
